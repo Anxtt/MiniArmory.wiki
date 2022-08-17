@@ -1,0 +1,1 @@
+Initially, the idea was to make a tracker of characters using Blizzard's API, but due to circumstances I made a very plain and modest WoW-like armory with the option to play arenas(in-game gamemode) which resembles a simulator.
